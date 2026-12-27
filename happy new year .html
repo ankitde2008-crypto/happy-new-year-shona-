@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<style>body{margin:0}html{min-height:100%}[hidden]{display:none!important}*{box-sizing:border-box}</style>
+<title>Happy New Year, Shona</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="A New Year 2027 love letter website for Shona. It has fireworks you set off by tapping, a letter, and things loved about her. A romantic greeting card on a night sky.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap">
+<style>
+/* One column night sky: greeting, letter, reasons, promises */
+:root{color-scheme:dark;--sky:#160f2e;--sky2:#3a1c4f;--paper:#fff3e6;--ink:#3a1836;--text:#fbeef4;--rose:#ff6f91;--gold:#ffc75f;--script:'Dancing Script',cursive;--serif:'Fraunces',Georgia,serif}
+body{background:linear-gradient(180deg,var(--sky),var(--sky2) 55%,var(--sky));color:var(--text);font:400 17px/1.7 var(--serif);min-height:100%}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+main{max-width:560px;margin:0 auto;padding-block:48px 64px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:56px;text-align:center}
+h1{font:700 clamp(3.2rem,15vw,5.2rem)/1.05 var(--script);margin:0;color:var(--gold);text-shadow:0 0 28px #ffc75f66}
+h1 span{display:block;color:var(--rose);text-shadow:0 0 28px #ff6f9166}
+h2{font:700 2.2rem/1.2 var(--script);margin:0 0 16px;color:var(--gold)}
+.lead{font-size:1.2rem;font-style:italic;margin:20px 0}
+button{font:600 1rem var(--serif);background:var(--rose);color:var(--sky);border:0;border-radius:99px;padding:14px 26px;cursor:pointer;box-shadow:0 8px 30px #ff6f9155}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.letter{background:var(--paper);color:var(--ink);border-radius:6px;padding:32px 24px;text-align:left;box-shadow:0 20px 50px #0007;transform:rotate(-1deg)}
+.letter h2{color:#a8234f}
+.sign{font:700 1.8rem var(--script);text-align:right;margin:8px 0 0}
+ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:18px}
+li b{display:block;font:700 1.6rem var(--script);color:var(--rose)}
+.end{font:700 2rem/1.4 var(--script);color:var(--gold)}
+.gate{position:fixed;inset:0;z-index:5;background:radial-gradient(circle at 50% 40%,#4a2160,#120b26 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:24px;text-align:center;transition:opacity .8s,visibility .8s}
+.gate.open{opacity:0;visibility:hidden}
+.env{width:220px;height:146px;position:relative;background:var(--paper);border-radius:10px;border:0;padding:0;animation:float 3s ease-in-out infinite}
+.env::before{content:"";position:absolute;inset:0 0 40% 0;background:#f3d9cc;clip-path:polygon(0 0,100% 0,50% 100%)}
+.env span{position:absolute;left:50%;top:52%;translate:-50% -50%;font-size:3rem}
+@keyframes float{50%{transform:translateY(-12px)}}
+.hold{width:150px;height:150px;border-radius:50%;margin:8px auto;font-size:3.4rem;background:conic-gradient(var(--gold) calc(var(--p,0)*1%),#ffffff22 0);box-shadow:none;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.card{min-height:150px;width:100%;background:#ffffff14;border:1px solid #ff6f9177;color:var(--text);border-radius:20px;box-shadow:none;font:400 1.15rem/1.6 var(--serif)}
+.card b{display:block;font:700 2rem var(--script);color:var(--rose)}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+@media (prefers-reduced-motion:reduce){.env{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="gate" id="gate">
+<h2>Shona, something is waiting for you</h2>
+<button class="env" id="env" aria-label="Open your letter"><span>💌</span></button>
+<p>Tap the envelope</p>
+</div>
+<main>
+<header>
+<h1>Happy New Year<span>my Shona</span></h1>
+<p class="lead">You are the best thing that ever happened to me.</p>
+<button id="boom">Tap for fireworks ✨</button>
+</header>
+<article class="letter">
+<h2>Dear kuchu pu,</h2>
+<p>Another year is here, and the one thing I want to carry into it is you.</p>
+<p>You are the best thing that ever happened to me. When I'm near you, I feel comfortable in a way I can't explain. Just being with you is enough to make an ordinary moment special.</p>
+<p>You are my one and only, so kind-hearted and so very important to me. I don't only want this New Year with you. I want all the ones after it too.</p>
+<p>Thank you for being you, and for loving me the way you do.</p>
+<p class="sign">Forever yours,<br>Ankit ❤</p>
+</article>
+<section>
+<h2>Things I love about you</h2>
+<button class="card" id="card" aria-live="polite"><b>Tap me</b>Six little reasons, one at a time</button>
+</section>
+<section>
+<h2>Hold my hand</h2>
+<p>Like when we cross the road. Press and hold.</p>
+<button class="hold" id="hold" aria-label="Press and hold to hold my hand">🤝</button>
+<p id="held" aria-live="polite">&nbsp;</p>
+</section>
+<section>
+<h2>One question</h2>
+<p>Will you stay with me in 2027, and all the years after?</p>
+<div class="row"><button id="yes">Yes 💕</button><button id="yes2">Obviously yes</button></div>
+<p class="end" id="ans" aria-live="polite"></p>
+</section>
+<section>
+<h2>My promise for 2027</h2>
+<p>I'll hold your hand, listen to you, make time for you, and try every day to treat you the way you deserve.</p>
+<p class="end">Happy New Year, Shona.<br>I love you. 💕</p>
+</section>
+</main>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const c=$('fx'),x=c.getContext('2d');let P=[],run=false;
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){c.width=innerWidth;c.height=innerHeight}size();addEventListener('resize',size);
+function burst(px,py){const col=['#ff6f91','#ffc75f','#fff3e6','#c79bff'][Math.random()*4|0];
+for(let i=0;i<60;i++){const a=i/60*6.283,v=1+Math.random()*3.5;P.push({x:px,y:py,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,col})}
+if(!run){run=true;requestAnimationFrame(draw)}}
+function draw(){x.clearRect(0,0,c.width,c.height);
+P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.035;p.vx*=.985;p.l-=.012;x.globalAlpha=Math.max(p.l,0);x.fillStyle=p.col;x.beginPath();x.arc(p.x,p.y,2.4,0,7);x.fill()});
+P=P.filter(p=>p.l>0);if(P.length)requestAnimationFrame(draw);else run=false}
+function show(n){if(still)return;for(let i=0;i<n;i++)setTimeout(()=>burst(c.width*(.15+Math.random()*.7),c.height*(.1+Math.random()*.45)),i*260)}
+$('boom').onclick=()=>show(7);
+addEventListener('click',e=>{if(!still&&!e.target.closest('button'))burst(e.clientX,e.clientY)});
+let ac;function note(f,d){if(!ac)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+d;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.12,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+1.4);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1.5)}
+const chime=()=>[523,659,784,1047,988,784].forEach((f,i)=>note(f,i*.28));
+document.body.style.overflow='hidden';document.querySelector('main').inert=true;
+$('env').onclick=()=>{try{ac=new AudioContext();chime()}catch(e){}$('gate').classList.add('open');document.body.style.overflow='';document.querySelector('main').inert=false;show(8)};
+const R=[['Your smile','It makes everything feel lighter.'],['Your cute laugh','My favourite sound.'],['Your eyes','I could get lost in them.'],['Your hair','So silky and shiny.'],['The way you talk','And the way you love me.'],['Being near you','It feels like comfort.']];let n=0;
+$('card').onclick=e=>{const r=R[n++%R.length];$('card').innerHTML='<b>'+r[0]+'</b>'+r[1];const q=$('card').getBoundingClientRect();if(!still)burst(q.left+q.width/2,q.top+30)};
+let p=0,iv;const h=$('hold');
+function start(){if(p>=100)return;clearInterval(iv);iv=setInterval(()=>{p+=2;h.style.setProperty('--p',p);if(p>=100){clearInterval(iv);$('held').textContent="Got you. I'm not letting go.";chime();show(5)}},40)}
+function stop(){clearInterval(iv);if(p<100){p=0;h.style.setProperty('--p',0)}}
+h.onpointerdown=start;['pointerup','pointerleave','pointercancel'].forEach(k=>h.addEventListener(k,stop));
+h.onkeydown=e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat)start()};h.onkeyup=stop;h.oncontextmenu=e=>e.preventDefault();
+['yes','yes2'].forEach(i=>$(i).onclick=()=>{$('ans').textContent="Then this is already my happiest year.";chime();show(12)});
+})();
+</script>
+</body>
+</html>
